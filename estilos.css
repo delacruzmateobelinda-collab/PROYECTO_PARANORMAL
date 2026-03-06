@@ -1,0 +1,181 @@
+/* 1. RESET BÁSICO Y ESTILO GENERAL */
+/* Esto quita los márgenes por defecto del navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212; /* Fondo casi negro */
+    color: #e0e0e0; /* Texto gris claro para no lastimar la vista */
+    font-family: 'Courier New', Courier, monospace; /* Fuente estilo máquina de escribir/expediente secreto */
+    line-height: 1.6;
+}
+
+/* 2. ENCABEZAMIENTO */
+header {
+    background-color: #000000;
+    color: #8a2be2; /* Púrpura misterioso */
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid #8a2be2;
+}
+
+/* 3. MENÚ DE NAVEGACIÓN */
+nav {
+    background-color: #1a1a1a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none; /* Quita las viñetas de la lista */
+}
+
+nav ul li {
+    display: inline; /* Pone los elementos del menú en una sola línea horizontal */
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #39ff14; /* Verde fosforescente/alienígena */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #ffffff; /* Cambia a blanco cuando pasas el ratón encima */
+    text-decoration: underline;
+}
+
+/* 4. ESTRUCTURA (LAYOUT) DEL CONTENIDO */
+/* Usamos Flexbox para poner el contenido principal y el lateral uno al lado del otro */
+.contenedor-principal {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto; /* Centra el contenedor en la pantalla */
+    padding: 0 20px;
+}
+
+/* Contenido Principal */
+main {
+    flex: 3; /* Toma 3 partes del espacio disponible */
+    background-color: #1e1e1e;
+    padding: 30px;
+    margin-right: 20px;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+
+/* Contenido Lateral (Aside) */
+aside {
+    flex: 1; /* Toma 1 parte del espacio disponible */
+    background-color: #1a1a1a;
+    padding: 20px;
+    border: 1px solid #444;
+    border-left: 4px solid #8a2be2;
+}
+
+/* 5. ESTILOS INTERNOS (Títulos, Secciones, Imágenes) */
+hr {
+    margin: 20px 0; /* Agrega espacio arriba y abajo para que no se vea amontonado */
+    border: 0;
+    border-top: 1px solid #8a2be2; /* Un borde púrpura delgado para que combine */
+}
+
+h2, h3 {
+    color: #8a2be2;
+    margin-bottom: 15px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #555;
+}
+
+img {
+    border: 2px solid #39ff14;
+    border-radius: 4px;
+    margin: 10px;
+}
+
+/* 6. TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Une los bordes de la tabla [cite: 318] */
+    margin-top: 15px;
+    background-color: #111;
+}
+
+th, td {
+    border: 1px solid #39ff14;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #000;
+    color: #39ff14;
+}
+
+/* 7. FORMULARIO DE CONTACTO */
+form {
+    background-color: #111;
+    padding: 20px;
+    border: 1px solid #444;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #222;
+    color: #39ff14; /* El texto que escriba el usuario se verá verde */
+    border: 1px solid #555;
+}
+
+input[type="submit"] {
+    background-color: #8a2be2;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+input[type="submit"]:hover {
+    background-color: #5c1b99;
+}
+
+/* 8. PIE DE PÁGINA */
+footer {
+    background-color: #000;
+    color: #888;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    border-top: 3px solid #8a2be2;
+}
+
+footer a {
+    color: #39ff14;
+}
+/* 9. DISEÑO RESPONSIVO (Móviles y Tablets) */
+@media (max-width: 768px) {
+    .contenedor-principal {
+        flex-direction: column; /* Apila el contenido principal y el lateral uno sobre otro */
+    }
+    main {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    nav ul li {
+        display: block; /* Pone los botones del menú uno debajo del otro */
+        margin: 10px 0;
+    }
+}
